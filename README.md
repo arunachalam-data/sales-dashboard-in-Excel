@@ -26,6 +26,9 @@ Created interactive Excel dashboard
 Developed KPIs and visualizations
 Identified business insights
 Created an analytical report with recommendations
+
+
+
 📁 Portfolio structure
 Project 01 — Sales Performance Analysis
 │
